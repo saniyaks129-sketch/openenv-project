@@ -1,0 +1,10 @@
+name: customer-support-env
+description: AI environment for customer support triage
+
+tasks:
+  - name: classification
+    difficulty: easy
+  - name: priority
+    difficulty: medium
+  - name: full_triage
+    difficulty: hard
